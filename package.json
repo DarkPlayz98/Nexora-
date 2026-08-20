@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "test": "node tests/nexora.test.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}
